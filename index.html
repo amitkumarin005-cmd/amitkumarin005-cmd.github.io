@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amit Kumar | Aviation Engineering</title>
+<meta name="description" content="Portfolio of Amit Kumar, B.Tech Aviation Engineering student at Gati Shakti Vishwavidyalaya, Vadodara.">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#f3f6fa;--card:#fff;--ink:#10243e;--mute:#4d627d;--line:#c9d5e4;--amber:#9a5b00}
+@media (prefers-color-scheme:dark){:root{--bg:#0a1a30;--card:#11274a;--ink:#eef4fc;--mute:#a9bcd6;--line:#274670;--amber:#ffb627}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Barlow,system-ui,sans-serif}
+.wrap{max-width:960px;margin:auto;padding:0 20px}
+a{color:var(--amber)}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.1}
+h1{font-size:clamp(3.2rem,12vw,7rem)}
+h2{font-size:2.2rem;margin-bottom:24px}
+h3{font-size:1.45rem;margin-bottom:6px}
+nav{display:flex;flex-wrap:wrap;gap:20px;padding-top:20px;padding-bottom:20px}
+nav a{color:var(--ink);text-decoration:none}
+header{padding:56px 0 40px}
+header p{max-width:36em;color:var(--mute);font-size:1.2rem;margin:16px 0 28px}
+.btn{display:inline-block;padding:10px 20px;border:2px solid var(--amber);margin:0 10px 10px 0;text-decoration:none;font-weight:600}
+.runway{height:8px;margin-top:40px;background:repeating-linear-gradient(90deg,var(--amber) 0 48px,transparent 48px 80px)}
+section{padding:48px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px}
+article{background:var(--card);border:1px solid var(--line);padding:22px}
+article p{color:var(--mute);margin-bottom:10px}
+.path{border-left:3px dashed var(--amber);padding-left:24px}
+.path>div{margin-bottom:28px}
+.todo{border:1px dashed var(--amber);padding:2px 8px;font-size:.9rem;display:inline-block}
+footer{border-top:1px solid var(--line);padding:32px 0 48px}
+</style>
+</head>
+<body>
+<nav class="wrap"><a href="#about">About</a><a href="#journey">Journey</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+
+<header class="wrap">
+  <h1>Amit Kumar</h1>
+  <p>First-year B.Tech Aviation Engineering student at Gati Shakti Vishwavidyalaya, Vadodara, working on rockets, flight systems and student engineering teams.</p>
+  <a class="btn" href="#projects">See my projects</a>
+  <a class="btn" href="https://www.linkedin.com/in/amitkumar-05j">Visit my LinkedIn</a>
+  <div class="runway" aria-hidden="true"></div>
+</header>
+
+<main class="wrap">
+<section id="about">
+  <h2>About me</h2>
+  <p>I am interested in building a career in aviation and aerospace, with organisations such as AAI, Airbus, Safran and GE Aerospace. My interests include aerodynamics, simulation and propulsion.</p>
+</section>
+
+<section id="journey">
+  <h2>Journey</h2>
+  <div class="path">
+    <div><h3>Industrial intern, Airports Authority of India</h3>
+      <p>One-month internship at Netaji Subhas Chandra Bose International Airport, Kolkata.</p>
+      <span class="todo">Add dates and two things you did or learned</span></div>
+    <div><h3>Community Coordinator, AeroNova</h3>
+      <p>Coordinating a student engineering community with four domains, from competitions to software and outreach.</p></div>
+    <div><h3>B.Tech Aviation Engineering, GSV</h3>
+      <p>Coursework includes aircraft configurations, landing gear, engineering mechanics, mathematics and Python.</p></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    <article><h3>Experimental rocket</h3>
+      <p>Four-member team project planned in stages: test model, flight vehicle, parachute recovery and thrust-vector control. Tools include OpenRocket, CAD and MATLAB/Simulink.</p>
+      <span class="todo">Add your role, current stage and a photo</span></article>
+    <article><h3>S-ARM sounding rocket</h3>
+      <p>Literature survey for NACDEC-X with team AeroNova, on a sounding rocket for microgravity research. I work on aerodynamics, simulation and propulsion.</p></article>
+    <article><h3>Flap practice trainer</h3>
+      <p>Team-built teaching device that simulates aircraft high-lift systems, covering flap mechanics, safety, lift calculation, power, cockpit instruments and electric deflection.</p>
+      <span class="todo">Add your role, status and a photo</span></article>
+    <article><h3>Flying taxi research</h3>
+      <p>Planning an open, college-wide effort toward a two-person personal air vehicle, starting with research, feasibility and requirements.</p>
+      <span class="todo">Add current progress</span></article>
+  </div>
+</section>
+</main>
+
+<footer class="wrap" id="contact">
+  <h2>Contact</h2>
+  <p><a href="https://www.linkedin.com/in/amitkumar-05j">LinkedIn</a></p>
+  <p><span class="todo">Add your email, GitHub link and résumé PDF</span></p>
+</footer>
+</body>
+</html>
